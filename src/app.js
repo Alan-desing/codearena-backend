@@ -17,3 +17,7 @@ module.exports = app;
 const authRoutes = require('./routes/auth.routes');
 
 app.use('/api/auth', authRoutes);
+
+const torneosRoutes = require('./routes/torneos.routes');
+
+app.use('/api/torneos', torneosRoutes);
