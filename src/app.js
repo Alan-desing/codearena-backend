@@ -21,3 +21,7 @@ app.use('/api/auth', authRoutes);
 const torneosRoutes = require('./routes/torneos.routes');
 
 app.use('/api/torneos', torneosRoutes);
+
+const rankingRoutes = require('./routes/ranking.routes');
+
+app.use('/api/ranking', rankingRoutes);
